@@ -11,3 +11,19 @@ The IoT Camera is a iot hardware platform for RT-Thread, therefore, many of RT-T
 ## Hardware
 
 0. Think about the none-sensor version.
+
+## Progress
+
+### IoT camera 
+
+   - [x] IoT camera code.
+   - [ ] wlan driver
+   - [ ] KConfig for IoT camera
+   - [ ] micropython porting.
+
+### RT-Thread Next Generation
+
+   - [x] select/poll API.
+   - [x] Better compatibility definition for libc (between different compiler). 
+   - [ ] termios API.
+   - [ ] Packages System based on buildroot.
