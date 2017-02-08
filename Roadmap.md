@@ -1,4 +1,4 @@
-The IoT Camera is the new toy hardware platform for RT-Thread, therefore, more works are around with RT-Thread RTOS.
+The IoT Camera is a iot hardware platform for RT-Thread, therefore, many of RT-Thread RTOS evolution is involved.
 
 ## Software
 
